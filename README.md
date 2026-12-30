@@ -6,7 +6,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "resource_group" {
-  source      = "../tf-module-azurerm-resource-group"
+  source      = "../terraform-azurerm-resource-group"
   workload    = "orders"
   environment = "dev"
   location    = "eastus"

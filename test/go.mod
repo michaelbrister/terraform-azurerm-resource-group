@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-resource-group/test
+module github.com/michaelbrister/terraform-azurerm-resource-group/test
 
 go 1.26.0
 
